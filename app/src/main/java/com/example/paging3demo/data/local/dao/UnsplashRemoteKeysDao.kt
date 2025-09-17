@@ -8,10 +8,10 @@ import com.example.paging3demo.model.UnsplashedRemoteKeys
 
 
 @Dao
-interface UnsplashedRemoteKeysDao {
+interface UnsplashRemoteKeysDao {
 
     @Query("SELECT * FROM unsplash_remote_keys WHERE id = :id")
-    suspend fun getRemoteKeys(id: Int): UnsplashedRemoteKeys
+    suspend fun getRemoteKeys(id: String): UnsplashedRemoteKeys
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun addAllRemoteKeys(remoteKeys: List<UnsplashedRemoteKeys>)

@@ -1,9 +1,8 @@
 package com.example.paging3demo.data.remote
 
-import com.example.paging3demo.model.UnsplashedImage
+import com.example.paging3demo.model.UnsplashImage
 import retrofit2.http.GET
 import retrofit2.http.Header
-import retrofit2.http.Headers
 import retrofit2.http.Query
 
 interface UnsplashApi {
@@ -12,8 +11,8 @@ interface UnsplashApi {
     suspend fun getAllImages(
         @Header("Authorization") auth : String,
         @Query("page") page : Int,
-        @Query("per_page") per_page : Int
-    ) : List<UnsplashedImage>
+        @Query("per_page") perPage : Int
+    ) : List<UnsplashImage>
 
 
 
@@ -21,6 +20,6 @@ interface UnsplashApi {
     suspend fun searchPhotos(
         @Header("Authorization") auth : String,
         @Query("page") page : Int,
-        @Query("per_page") per_page : Int
+        @Query("per_page") perPage : Int
     )
 }

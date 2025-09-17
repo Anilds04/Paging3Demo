@@ -9,7 +9,7 @@ import kotlinx.serialization.Serializable
 
 @Serializable
 @Entity(tableName = Constants.UNSPLASHED_IMAGE_TABLE)
-data class UnsplashedImage(
+data class UnsplashImage(
     @PrimaryKey(autoGenerate = false)
     val id: String,
     val likes: Int,

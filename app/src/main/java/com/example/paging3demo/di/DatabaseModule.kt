@@ -2,7 +2,7 @@ package com.example.paging3demo.di
 
 import android.content.Context
 import androidx.room.Room
-import com.example.paging3demo.data.local.UnsplashedDatabase
+import com.example.paging3demo.data.local.UnsplashDatabase
 import com.example.paging3demo.utils.Constants.UNSPLASH_DATABASE
 import dagger.Module
 import dagger.Provides
@@ -17,10 +17,10 @@ object DatabaseModule {
 
     @Provides
     @Singleton
-    fun providesDataBase(@ApplicationContext context: Context): UnsplashedDatabase {
+    fun providesDataBase(@ApplicationContext context: Context): UnsplashDatabase {
         return Room.databaseBuilder(
             context,
-            UnsplashedDatabase::class.java,
+            UnsplashDatabase::class.java,
             UNSPLASH_DATABASE
         ).build()
     }

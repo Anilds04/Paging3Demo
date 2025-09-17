@@ -7,7 +7,7 @@ import com.example.paging3demo.utils.Constants
 @Entity(tableName = Constants.UNSPLASHED_REMOTE_KEYS)
 data class UnsplashedRemoteKeys (
     @PrimaryKey(autoGenerate = false)
-    val id : Int,
+    val id : String,
     val nextPage : Int?,
-    val previousPage : Int?
+    val prevPage : Int?
 )
